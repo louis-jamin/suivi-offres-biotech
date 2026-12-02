@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-02",
   "vocab": {
     "stages": [
       "Not applied",
@@ -1410,7 +1410,7 @@
       "first_seen": "2026-11-23",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-04",
+      "closes_estimated": "2027-01-06",
       "closes_confidence": "low",
       "start_date": "2027-09-01",
       "start_precision": "month",
@@ -1465,6 +1465,39 @@
       "status": "closed",
       "closed_on": "2026-11-17",
       "uid": "brainlab-00cfc93170af"
+    },
+    {
+      "company": "Brainlab",
+      "title": "Working Student - Software Quality Assurance",
+      "url": "https://jobs.smartrecruiters.com/brainlab/744000164575992",
+      "location": "Munich, de",
+      "country": "",
+      "first_seen": "2026-12-02",
+      "posted_at": "2026-12-01",
+      "closes_at": "",
+      "closes_estimated": "2027-01-10",
+      "closes_confidence": "high",
+      "start_date": "",
+      "start_precision": "",
+      "start_evidence": "",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [
+        "Are you an undergraduate student in Munich nearing graduation and planning to pursue a Master's degree?",
+        "Join our Software Quality Assurance team at Brainlab HQ (no remote) and gain hands-on experience in medical software testing!",
+        "Good knowledge of English and German",
+        "Practical experience: Opportunity to build career experience in an exciting international company with a lasting impact on medical technology based in Munich"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "brainlab-30ccacc67dfc"
     },
     {
       "company": "Brainlab",
@@ -1538,7 +1571,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "2026-04-23",
       "closes_at": "",
-      "closes_estimated": "2026-12-07",
+      "closes_estimated": "2026-12-09",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -1602,7 +1635,7 @@
       "first_seen": "2026-10-16",
       "posted_at": "2026-10-16",
       "closes_at": "",
-      "closes_estimated": "2026-12-07",
+      "closes_estimated": "2026-12-09",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -1735,8 +1768,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-02",
       "uid": "brainlab-d83e5086f276"
     },
     {
@@ -1772,8 +1805,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-02",
       "uid": "docplanner-6aa2fafc2447"
     },
     {
@@ -1808,8 +1841,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-02",
       "uid": "docplanner-f934dd8886dc"
     },
     {
@@ -2530,6 +2563,35 @@
     },
     {
       "company": "Eurofins",
+      "title": "IT Internship (3-month or 6-month opportunity)",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000164573440",
+      "location": "Brussels, be",
+      "country": "",
+      "first_seen": "2026-12-02",
+      "posted_at": "2026-12-01",
+      "closes_at": "",
+      "closes_estimated": "2027-01-10",
+      "closes_confidence": "high",
+      "start_date": "",
+      "start_precision": "",
+      "start_evidence": "",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "3 months",
+      "requirements": [
+        "Education: Currently pursuing a master’s degree in computer science, information technology, data science, software engineering, business analysis or a related field."
+      ],
+      "languages": [
+        "English"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "eurofins-b4098c8f591c"
+    },
+    {
+      "company": "Eurofins",
       "title": "Technicien.ne Préleveur.se d'Eau",
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000146938937",
       "location": "Nice, fr",
@@ -2584,8 +2646,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-02",
       "uid": "eurofins-bb2e41f377a7"
     },
     {
@@ -4826,7 +4888,7 @@
       "first_seen": "2026-09-28",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2026-12-30",
+      "closes_estimated": "2027-01-01",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -4963,7 +5025,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2026-12-30",
+      "closes_estimated": "2027-01-01",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5643,7 +5705,7 @@
       "first_seen": "2026-10-01",
       "posted_at": "2026-10-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-07",
+      "closes_estimated": "2026-12-09",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "month",
@@ -11485,9 +11547,9 @@
       "location": "Paris office",
       "country": "",
       "first_seen": "2026-11-10",
-      "posted_at": "2026-11-10",
+      "posted_at": "2026-12-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-15",
+      "closes_estimated": "2027-01-05",
       "closes_confidence": "high",
       "start_date": "",
       "start_precision": "",
@@ -11510,8 +11572,8 @@
       ],
       "process": "HR screen",
       "process_rounds": 1,
-      "status": "closed",
-      "closed_on": "2026-11-16",
+      "status": "open",
+      "closed_on": "",
       "uid": "sonio-8c39fd9e99dd"
     },
     {
@@ -11521,9 +11583,9 @@
       "location": "Paris office",
       "country": "",
       "first_seen": "2026-11-10",
-      "posted_at": "2026-11-10",
+      "posted_at": "2026-12-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-15",
+      "closes_estimated": "2027-01-05",
       "closes_confidence": "high",
       "start_date": "",
       "start_precision": "",
@@ -11547,8 +11609,8 @@
       ],
       "process": "HR screen",
       "process_rounds": 1,
-      "status": "closed",
-      "closed_on": "2026-11-16",
+      "status": "open",
+      "closed_on": "",
       "uid": "sonio-9d3eae5db4c5"
     },
     {
