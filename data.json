@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "vocab": {
     "stages": [
       "Not applied",
@@ -1410,7 +1410,7 @@
       "first_seen": "2026-11-23",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-07",
+      "closes_estimated": "2027-01-08",
       "closes_confidence": "low",
       "start_date": "2027-09-01",
       "start_precision": "month",
@@ -1571,7 +1571,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "2026-04-23",
       "closes_at": "",
-      "closes_estimated": "2026-12-10",
+      "closes_estimated": "2026-12-11",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -1649,8 +1649,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-04",
       "uid": "brainlab-9968177e2002"
     },
     {
@@ -4888,7 +4888,7 @@
       "first_seen": "2026-09-28",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-02",
+      "closes_estimated": "2027-01-03",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5025,7 +5025,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-02",
+      "closes_estimated": "2027-01-03",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5705,7 +5705,7 @@
       "first_seen": "2026-10-01",
       "posted_at": "2026-10-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-10",
+      "closes_estimated": "2026-12-11",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "month",
@@ -5758,8 +5758,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-04",
       "uid": "lesaffre-6f9e65afc6c8"
     },
     {
