@@ -5022,8 +5022,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-05",
+      "status": "open",
+      "closed_on": "",
       "uid": "institut-pasteur-00984c9991d6"
     },
     {
@@ -5053,8 +5053,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-05",
+      "status": "open",
+      "closed_on": "",
       "uid": "institut-pasteur-02e2e102356f"
     },
     {
@@ -5116,7 +5116,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-03",
+      "closes_estimated": "2027-01-04",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5128,8 +5128,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-05",
+      "status": "open",
+      "closed_on": "",
       "uid": "institut-pasteur-45374d7c55dd"
     },
     {
@@ -5224,8 +5224,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-05",
+      "status": "open",
+      "closed_on": "",
       "uid": "institut-pasteur-91108dca301a"
     },
     {
@@ -5288,8 +5288,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-05",
+      "status": "open",
+      "closed_on": "",
       "uid": "institut-pasteur-f811cd1f71dc"
     },
     {
@@ -6616,8 +6616,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-05",
       "uid": "roche-4cd1d2f15b20"
     },
     {
@@ -11916,8 +11916,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-05",
       "uid": "viatris-da1b2adb5d8b"
     },
     {
