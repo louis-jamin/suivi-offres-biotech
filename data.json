@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "vocab": {
     "stages": [
       "Not applied",
@@ -1410,7 +1410,7 @@
       "first_seen": "2026-11-23",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-08",
+      "closes_estimated": "2027-01-09",
       "closes_confidence": "low",
       "start_date": "2027-09-01",
       "start_precision": "month",
@@ -1571,7 +1571,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "2026-04-23",
       "closes_at": "",
-      "closes_estimated": "2026-12-11",
+      "closes_estimated": "2026-12-12",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -4224,8 +4224,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-05",
       "uid": "gsk-8bc8ee1caf4a"
     },
     {
@@ -4979,7 +4979,7 @@
       "first_seen": "2026-09-28",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-03",
+      "closes_estimated": "2027-01-04",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5022,8 +5022,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-05",
       "uid": "institut-pasteur-00984c9991d6"
     },
     {
@@ -5053,8 +5053,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-05",
       "uid": "institut-pasteur-02e2e102356f"
     },
     {
@@ -5128,8 +5128,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-05",
       "uid": "institut-pasteur-45374d7c55dd"
     },
     {
@@ -5224,8 +5224,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-05",
       "uid": "institut-pasteur-91108dca301a"
     },
     {
@@ -5288,8 +5288,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-05",
       "uid": "institut-pasteur-f811cd1f71dc"
     },
     {
@@ -5796,7 +5796,7 @@
       "first_seen": "2026-10-01",
       "posted_at": "2026-10-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-11",
+      "closes_estimated": "2026-12-12",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "month",
@@ -6594,6 +6594,31 @@
       "status": "closed",
       "closed_on": "2026-11-09",
       "uid": "roche-4911d289bb08"
+    },
+    {
+      "company": "Roche",
+      "title": "AI Patient Simulation Internship (6 months as of March 2027 in Basel)",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Patient-Simulation-Internship--6-months-as-of-March-2027-in-Basel-_202611-130671",
+      "location": "Basel",
+      "country": "",
+      "first_seen": "2026-12-05",
+      "posted_at": "",
+      "closes_at": "",
+      "closes_estimated": "2027-01-19",
+      "closes_confidence": "low",
+      "start_date": "2027-03-01",
+      "start_precision": "month",
+      "start_evidence": "as of March 2027",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [],
+      "languages": [],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "roche-4cd1d2f15b20"
     },
     {
       "company": "Roche",
@@ -11875,33 +11900,24 @@
       "title": "Stagiaire Coordinateur Qualité, Sécurité, Performance Unité : Bioproduction Lysats (stage de 4 à 6 mois)- Chatillon sur Chalaronne",
       "url": "https://viatris.wd5.myworkdayjobs.com/External/job/Chatillon-sur-Chalaronne-Auvergne-Rhone-Alpes-France/Stagiaire-Coordinateur-Qualit--Scurit--Performance-Unit---Bioproduction-Lysats--stage-de-4--6-mois---Chatillon-sur-Chalaronne_R5675615",
       "location": "Chatillon-sur-Chalaronne, Auvergne-Rhone-Alpes, France",
-      "country": "France",
+      "country": "",
       "first_seen": "2026-11-17",
-      "posted_at": "2026-11-17",
+      "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-01",
-      "closes_confidence": "high",
+      "closes_estimated": "2027-01-19",
+      "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
       "start_evidence": "",
       "season": "Off-cycle",
       "contract": "Internship",
       "duration": "",
-      "requirements": [
-        "Pour ce poste, nous recherchons un candidat qui possède une combinaison efficace de compétences, talents et expériences suivants :",
-        "Bac +4 ou +5 avec des bases solides en biologie/biochimie/biotechnologie",
-        "Curiosité, capacité à apprendre",
-        "Aisance informatique",
-        "Esprit d’équipe",
-        "Capacité d’initiative et de synthèse",
-        "Force de proposition, prise de recul",
-        "Diversité et inclusion chez Viatris"
-      ],
+      "requirements": [],
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-11-18",
+      "status": "open",
+      "closed_on": "",
       "uid": "viatris-da1b2adb5d8b"
     },
     {
