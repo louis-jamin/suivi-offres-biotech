@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "vocab": {
     "stages": [
       "Not applied",
@@ -52,8 +52,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-07",
       "uid": "almirall-5e933501d3db"
     },
     {
@@ -113,8 +113,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-07",
       "uid": "almirall-ac6fda42bd3f"
     },
     {
@@ -1435,7 +1435,7 @@
       "first_seen": "2026-11-23",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-10",
+      "closes_estimated": "2027-01-11",
       "closes_confidence": "low",
       "start_date": "2027-09-01",
       "start_precision": "month",
@@ -1596,7 +1596,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "2026-04-23",
       "closes_at": "",
-      "closes_estimated": "2026-12-13",
+      "closes_estimated": "2026-12-14",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -2443,8 +2443,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-07",
       "uid": "eurofins-710f5c4214b7"
     },
     {
@@ -2527,6 +2527,42 @@
       "status": "closed",
       "closed_on": "2026-10-15",
       "uid": "eurofins-78cb07af4207"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Chargé de clientèle et pilotage de la performance - Support Client - Stage",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000165782604",
+      "location": "Lyon, fr",
+      "country": "",
+      "first_seen": "2026-12-07",
+      "posted_at": "2026-12-07",
+      "closes_at": "",
+      "closes_estimated": "2027-01-16",
+      "closes_confidence": "high",
+      "start_date": "2027-01-01",
+      "start_precision": "month",
+      "start_evidence": "Prise de poste : janvier 2027",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [
+        "Maîtrise avancée d'Excel (tableaux croisés dynamiques, recherche de données, formules, analyses) ;",
+        "Bonne capacité d'analyse et de traitement de données ;",
+        "Connaissance de Power BI, Tableau ou outil équivalent appréciée ;",
+        "Aisance avec les outils CRM et les systèmes d'information ;",
+        "Capacités rédactionnelles et analytiques.",
+        "Compétences comportementales",
+        "Sens du service client ;",
+        "Rigueur et organisation ;"
+      ],
+      "languages": [
+        "French"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "eurofins-7a8e641fde05"
     },
     {
       "company": "Eurofins",
@@ -2648,8 +2684,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-07",
       "uid": "eurofins-b1ffd799ae76"
     },
     {
@@ -4237,7 +4273,7 @@
       "first_seen": "2026-12-04",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-20",
+      "closes_estimated": "2027-01-21",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "year",
@@ -4249,8 +4285,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-06",
+      "status": "open",
+      "closed_on": "",
       "uid": "gsk-8bc8ee1caf4a"
     },
     {
@@ -5004,7 +5040,7 @@
       "first_seen": "2026-09-28",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-04",
+      "closes_estimated": "2027-01-06",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5020,8 +5056,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-06",
+      "status": "open",
+      "closed_on": "",
       "uid": "institut-curie-e8143a4edc5c"
     },
     {
@@ -5141,7 +5177,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-05",
+      "closes_estimated": "2027-01-06",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5821,7 +5857,7 @@
       "first_seen": "2026-10-01",
       "posted_at": "2026-10-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-13",
+      "closes_estimated": "2026-12-14",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "month",
@@ -11749,8 +11785,8 @@
       ],
       "process": "HR screen",
       "process_rounds": 1,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-07",
       "uid": "sonio-8c39fd9e99dd"
     },
     {
@@ -11786,8 +11822,8 @@
       ],
       "process": "HR screen",
       "process_rounds": 1,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-07",
       "uid": "sonio-9d3eae5db4c5"
     },
     {
