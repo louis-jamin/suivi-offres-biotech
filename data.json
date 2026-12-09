@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "vocab": {
     "stages": [
       "Not applied",
@@ -63,8 +63,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-09",
       "uid": "almirall-5e933501d3db"
     },
     {
@@ -96,8 +96,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-09",
       "uid": "almirall-76d4d36bc7c1"
     },
     {
@@ -168,8 +168,8 @@
       ],
       "process": "Final / on-site",
       "process_rounds": 1,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-09",
       "uid": "almirall-ac6fda42bd3f"
     },
     {
@@ -254,8 +254,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-09",
       "uid": "almirall-c5d609257bae"
     },
     {
@@ -1526,7 +1526,7 @@
       "first_seen": "2026-11-23",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-12",
+      "closes_estimated": "2027-01-13",
       "closes_confidence": "low",
       "start_date": "2027-09-01",
       "start_precision": "month",
@@ -1687,7 +1687,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "2026-04-23",
       "closes_at": "",
-      "closes_estimated": "2026-12-15",
+      "closes_estimated": "2026-12-16",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -2418,6 +2418,36 @@
     },
     {
       "company": "Eurofins",
+      "title": "AI & Automation analyst - V.I.E Programme",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000166217189",
+      "location": "Brussels, be",
+      "country": "",
+      "first_seen": "2026-12-09",
+      "posted_at": "2026-12-09",
+      "closes_at": "",
+      "closes_estimated": "2027-01-18",
+      "closes_confidence": "high",
+      "start_date": "2027-02-01",
+      "start_precision": "month",
+      "start_evidence": "Start date: February 2027",
+      "season": "Graduate",
+      "contract": "VIE",
+      "duration": "12 months",
+      "requirements": [
+        "This V.I.E is an opportunity to combine AI development with real business transformation, gaining hands-on experience with Microsoft Copilot Studio, Coupa, automation and data analytics while working on projects with international exposure and visible business impact.",
+        "Education : Master’s degree from a leading engineering school or university, specialising in computer science, artificial intelligence, data science, software engineering or a related technical field."
+      ],
+      "languages": [
+        "English"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "eurofins-6728d3caa143"
+    },
+    {
+      "company": "Eurofins",
       "title": "Junior Performance Management Analyst",
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000161771239",
       "location": "Brussels, be",
@@ -2562,8 +2592,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-09",
       "uid": "eurofins-71709d363489"
     },
     {
@@ -5192,9 +5222,9 @@
       "first_seen": "2026-12-08",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-07",
+      "closes_estimated": "2027-01-08",
       "closes_confidence": "low",
-      "start_date": "2027-01-07",
+      "start_date": "2027-01-08",
       "start_precision": "asap",
       "start_evidence": "Starting date: As soon as possible",
       "season": "PhD / Thesis",
@@ -5228,7 +5258,7 @@
       "first_seen": "2026-09-28",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-07",
+      "closes_estimated": "2027-01-08",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5365,7 +5395,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-07",
+      "closes_estimated": "2027-01-08",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6045,7 +6075,7 @@
       "first_seen": "2026-10-01",
       "posted_at": "2026-10-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-15",
+      "closes_estimated": "2026-12-16",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "month",
@@ -6340,7 +6370,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-11-02",
       "closes_at": "",
-      "closes_estimated": "2026-12-15",
+      "closes_estimated": "2026-12-16",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6365,7 +6395,7 @@
       "first_seen": "2026-11-02",
       "posted_at": "2026-11-02",
       "closes_at": "",
-      "closes_estimated": "2026-12-15",
+      "closes_estimated": "2026-12-16",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
