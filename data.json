@@ -5904,7 +5904,7 @@
       "first_seen": "2026-12-12",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-26",
+      "closes_estimated": "2027-01-30",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5916,8 +5916,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-13",
+      "status": "open",
+      "closed_on": "",
       "uid": "ipsen-75b621f3a61a"
     },
     {
@@ -6219,7 +6219,7 @@
       "first_seen": "2026-11-22",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-09",
+      "closes_estimated": "2027-01-30",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6231,8 +6231,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-11-26",
+      "status": "open",
+      "closed_on": "",
       "uid": "ipsen-fdb44b9881e5"
     },
     {
@@ -7105,7 +7105,7 @@
       "first_seen": "2026-12-05",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-29",
+      "closes_estimated": "2027-01-30",
       "closes_confidence": "low",
       "start_date": "2027-03-01",
       "start_precision": "month",
@@ -7117,8 +7117,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-16",
+      "status": "open",
+      "closed_on": "",
       "uid": "roche-4cd1d2f15b20"
     },
     {
@@ -7305,6 +7305,36 @@
       "status": "closed",
       "closed_on": "2026-10-17",
       "uid": "roche-6b6cbec7bfb4"
+    },
+    {
+      "company": "Roche",
+      "title": "Intern – Patient Access & Digital Operations (6 months, Basel)",
+      "url": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern---Patient-Access---Digital-Operations--6-months--Basel-_202612-131435",
+      "location": "Basel",
+      "country": "Switzerland",
+      "first_seen": "2026-12-16",
+      "posted_at": "2026-12-10",
+      "closes_at": "2026-12-18",
+      "closes_estimated": "2026-12-18",
+      "closes_confidence": "stated",
+      "start_date": "2027-03-01",
+      "start_precision": "month",
+      "start_evidence": "Start Date: March 2027",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "12 months",
+      "requirements": [
+        "You are currently enrolled (or within 12 months of graduation) in a Bachelor’s or Master’s degree program in pharmaceutical sciences, biotechnology, life sciences, chemical engineering, healthcare technology, or a related field.",
+        "You bring strong analytical and problem-solving skills, paired with a curiosity for applying scientific knowledge to practical, real-world challenges."
+      ],
+      "languages": [
+        "English"
+      ],
+      "process": "Final / on-site",
+      "process_rounds": 1,
+      "status": "open",
+      "closed_on": "",
+      "uid": "roche-6c5cdfcbedb5"
     },
     {
       "company": "Roche",
@@ -7512,7 +7542,7 @@
       "first_seen": "2026-12-15",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-29",
+      "closes_estimated": "2027-01-30",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -7524,8 +7554,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-16",
+      "status": "open",
+      "closed_on": "",
       "uid": "roche-b248fe95b571"
     },
     {
