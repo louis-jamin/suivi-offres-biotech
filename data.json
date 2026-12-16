@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "vocab": {
     "stages": [
       "Not applied",
@@ -1526,7 +1526,7 @@
       "first_seen": "2026-11-23",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-19",
+      "closes_estimated": "2027-01-20",
       "closes_confidence": "low",
       "start_date": "2027-09-01",
       "start_precision": "month",
@@ -1581,6 +1581,39 @@
       "status": "closed",
       "closed_on": "2026-11-17",
       "uid": "brainlab-00cfc93170af"
+    },
+    {
+      "company": "Brainlab",
+      "title": "Working Student - Software Quality Assurance",
+      "url": "https://jobs.smartrecruiters.com/brainlab/744000167146710",
+      "location": "Munich, de",
+      "country": "",
+      "first_seen": "2026-12-16",
+      "posted_at": "2026-12-15",
+      "closes_at": "",
+      "closes_estimated": "2027-01-24",
+      "closes_confidence": "high",
+      "start_date": "",
+      "start_precision": "",
+      "start_evidence": "",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [
+        "Are you an undergraduate student in Munich nearing graduation and planning to pursue a Master's degree?",
+        "Join our Software Quality Assurance team at Brainlab HQ (no remote) and gain hands-on experience in medical software testing!",
+        "Good knowledge of English and German",
+        "Practical experience: Opportunity to build career experience in an exciting international company with a lasting impact on medical technology based in Munich"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "brainlab-24ddf6c41d4d"
     },
     {
       "company": "Brainlab",
@@ -1687,7 +1720,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "2026-04-23",
       "closes_at": "",
-      "closes_estimated": "2026-12-22",
+      "closes_estimated": "2026-12-23",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -2681,8 +2714,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-16",
       "uid": "eurofins-7a8e641fde05"
     },
     {
@@ -5258,9 +5291,9 @@
       "first_seen": "2026-12-08",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-14",
+      "closes_estimated": "2027-01-15",
       "closes_confidence": "low",
-      "start_date": "2027-01-14",
+      "start_date": "2027-01-15",
       "start_precision": "asap",
       "start_evidence": "Starting date: As soon as possible",
       "season": "PhD / Thesis",
@@ -5287,6 +5320,42 @@
     },
     {
       "company": "Institut Curie",
+      "title": "PhD Thesis Project (F/M) STxB technology for mucosal vaccination",
+      "url": "https://institut-curie.org/job/phd-thesis-project-fm-stxb-technology-mucosal-vaccination-1ev8m58elc",
+      "location": "",
+      "country": "",
+      "first_seen": "2026-12-16",
+      "posted_at": "",
+      "closes_at": "2027-03-01",
+      "closes_estimated": "2027-03-01",
+      "closes_confidence": "stated",
+      "start_date": "2027-05-02",
+      "start_precision": "day",
+      "start_evidence": "Starting date: 02/05/2027",
+      "season": "PhD / Thesis",
+      "contract": "PhD",
+      "duration": "",
+      "requirements": [
+        "· Master's degree in molecular biology, biotechnology, or a related discipline.",
+        "· Experience in experimental research and laboratory work acquired during academic training or internships.",
+        "· Excellent ability to work independently and strong communication skills in English.",
+        "· Ability to work as part of a team in an international and multidisciplinary research environment.",
+        "Desirable qualifications:",
+        "· Experience in protein biochemistry, particularly protein folding, purification, and biochemical characterization (UPLC, Western blotting), as well as chemical conjugation techniques.",
+        "· Hands-on experience in the preparation, formulation, and functionalization of lipid nanoparticles (LNPs). Proficiency in fundamental cell biology techniques, including mammalian cell culture, transfection, Western blotting, immunofluorescence, and fluorescence microscopy.",
+        "· Previous experience in interdisciplinary research projects would be an asset."
+      ],
+      "languages": [
+        "English"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "institut-curie-a495225e6cf1"
+    },
+    {
+      "company": "Institut Curie",
       "title": "Internships for students and doctors",
       "url": "https://institut-curie.org/internships-students-and-doctors",
       "location": "",
@@ -5294,7 +5363,7 @@
       "first_seen": "2026-09-28",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-14",
+      "closes_estimated": "2027-01-15",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5431,7 +5500,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-14",
+      "closes_estimated": "2027-01-15",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6161,7 +6230,7 @@
       "first_seen": "2026-10-01",
       "posted_at": "2026-10-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-22",
+      "closes_estimated": "2026-12-23",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "month",
@@ -6456,7 +6525,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-11-02",
       "closes_at": "",
-      "closes_estimated": "2026-12-22",
+      "closes_estimated": "2026-12-23",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6505,8 +6574,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-16",
       "uid": "raidium-7dd60d812551"
     },
     {
@@ -6545,7 +6614,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-11-04",
       "closes_at": "",
-      "closes_estimated": "2026-12-22",
+      "closes_estimated": "2026-12-23",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6981,8 +7050,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-16",
       "uid": "roche-4cd1d2f15b20"
     },
     {
@@ -7388,8 +7457,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-16",
       "uid": "roche-b248fe95b571"
     },
     {
