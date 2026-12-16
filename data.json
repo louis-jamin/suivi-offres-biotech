@@ -1922,6 +1922,37 @@
       "uid": "brainlab-d83e5086f276"
     },
     {
+      "company": "Brainlab",
+      "title": "Working Student Regulatory Affairs - Product Registrations",
+      "url": "https://jobs.smartrecruiters.com/brainlab/744000167380620",
+      "location": "Munich, de",
+      "country": "",
+      "first_seen": "2026-12-16",
+      "posted_at": "2026-12-16",
+      "closes_at": "",
+      "closes_estimated": "2027-01-25",
+      "closes_confidence": "high",
+      "start_date": "",
+      "start_precision": "",
+      "start_evidence": "",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [
+        "Computer proficiency is a must; a high working knowledge of MS Office is expected.",
+        "Practical experience: Opportunity to build career experience in an exciting international company with a lasting impact on medical technology based in Munich"
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "brainlab-fd0922071eb0"
+    },
+    {
       "company": "Docplanner",
       "title": "Junior Software Engineer – Early Career (Strong Problem solving & Coding Focus) – 100% Remote within Poland",
       "url": "https://jobs.ashbyhq.com/docplanner/9031585a-7b58-4d06-8d4d-6bf6522a5dda",
@@ -2251,8 +2282,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-16",
       "uid": "eurofins-4675e4fc3a9b"
     },
     {
@@ -2628,6 +2659,42 @@
       "status": "closed",
       "closed_on": "2026-12-09",
       "uid": "eurofins-71709d363489"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Chef de projet Marketing - Stage - F/H",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000167397309",
+      "location": "Lyon, fr",
+      "country": "",
+      "first_seen": "2026-12-16",
+      "posted_at": "2026-12-16",
+      "closes_at": "",
+      "closes_estimated": "2027-01-25",
+      "closes_confidence": "high",
+      "start_date": "2027-02-01",
+      "start_precision": "month",
+      "start_evidence": "prise de poste : Février/Mars 2027",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "6 months",
+      "requirements": [
+        "Organisé(e), curieux(se) et rigoureux(se).",
+        "Force de proposition, doté(e) d’une véritable aisance analytique et créative.",
+        "Autonome tout en appréciant le travail en équipe.",
+        "Animé(e) par l’envie d’apprendre, de proposer et de transformer.",
+        "Motivé(e) par le sens du service, la diversité des missions et la résolution de problématiques concrètes.",
+        "Une sensibilité au secteur de la santé, de l’innovation ou au numérique constitue un atout.",
+        "Date de prise de poste : Février/Mars 2027",
+        "Durée du stage : 6 mois (stage de fin d'étude ou césure)"
+      ],
+      "languages": [
+        "French"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "eurofins-747d0b35448b"
     },
     {
       "company": "Eurofins",
