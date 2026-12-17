@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "vocab": {
     "stages": [
       "Not applied",
@@ -1526,7 +1526,7 @@
       "first_seen": "2026-11-23",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-20",
+      "closes_estimated": "2027-01-21",
       "closes_confidence": "low",
       "start_date": "2027-09-01",
       "start_precision": "month",
@@ -1720,7 +1720,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "2026-04-23",
       "closes_at": "",
-      "closes_estimated": "2026-12-23",
+      "closes_estimated": "2026-12-24",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5358,9 +5358,9 @@
       "first_seen": "2026-12-08",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-15",
+      "closes_estimated": "2027-01-16",
       "closes_confidence": "low",
-      "start_date": "2027-01-15",
+      "start_date": "2027-01-16",
       "start_precision": "asap",
       "start_evidence": "Starting date: As soon as possible",
       "season": "PhD / Thesis",
@@ -5430,7 +5430,7 @@
       "first_seen": "2026-09-28",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-15",
+      "closes_estimated": "2027-01-16",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5567,7 +5567,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-15",
+      "closes_estimated": "2027-01-16",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5916,8 +5916,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-17",
       "uid": "ipsen-75b621f3a61a"
     },
     {
@@ -6231,8 +6231,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-17",
       "uid": "ipsen-fdb44b9881e5"
     },
     {
@@ -6297,7 +6297,7 @@
       "first_seen": "2026-10-01",
       "posted_at": "2026-10-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-23",
+      "closes_estimated": "2026-12-24",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "month",
@@ -6592,7 +6592,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-11-02",
       "closes_at": "",
-      "closes_estimated": "2026-12-23",
+      "closes_estimated": "2026-12-24",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6681,7 +6681,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-11-04",
       "closes_at": "",
-      "closes_estimated": "2026-12-23",
+      "closes_estimated": "2026-12-24",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -7117,8 +7117,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-17",
       "uid": "roche-4cd1d2f15b20"
     },
     {
@@ -7332,8 +7332,8 @@
       ],
       "process": "Final / on-site",
       "process_rounds": 1,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-17",
       "uid": "roche-6c5cdfcbedb5"
     },
     {
@@ -7554,8 +7554,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-17",
       "uid": "roche-b248fe95b571"
     },
     {
