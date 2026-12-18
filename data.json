@@ -61,8 +61,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-18",
       "uid": "almirall-3028d459be92"
     },
     {
@@ -86,8 +86,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-18",
       "uid": "almirall-5e933501d3db"
     },
     {
@@ -147,8 +147,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-18",
       "uid": "almirall-ac6fda42bd3f"
     },
     {
@@ -2062,9 +2062,37 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
+      "status": "closed",
+      "closed_on": "2026-12-18",
+      "uid": "eurofins-0693e848fe29"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Stage - Chef de projets Qualité (H/F) - Nantes (44)",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000167903384",
+      "location": "Nantes, fr",
+      "country": "",
+      "first_seen": "2026-12-18",
+      "posted_at": "2026-12-18",
+      "closes_at": "",
+      "closes_estimated": "2027-01-27",
+      "closes_confidence": "high",
+      "start_date": "2027-02-01",
+      "start_precision": "month",
+      "start_evidence": "Démarrage : février/mars 2027",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "6 months",
+      "requirements": [],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "process": "",
+      "process_rounds": null,
       "status": "open",
       "closed_on": "",
-      "uid": "eurofins-0693e848fe29"
+      "uid": "eurofins-13a22e29f1aa"
     },
     {
       "company": "Eurofins",
@@ -2547,8 +2575,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-18",
       "uid": "eurofins-6ca8cb6f6c42"
     },
     {
@@ -2736,6 +2764,39 @@
     },
     {
       "company": "Eurofins",
+      "title": "Working Student (m/f/d) Data Management & International Project Support",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000167918906",
+      "location": "Hamburg, de",
+      "country": "",
+      "first_seen": "2026-12-18",
+      "posted_at": "2026-12-18",
+      "closes_at": "",
+      "closes_estimated": "2027-01-27",
+      "closes_confidence": "high",
+      "start_date": "2027-01-17",
+      "start_precision": "asap",
+      "start_evidence": "start date as soon as possible",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [
+        "Currently enrolled in a degree programme, ideally in Business Informatics, Computer Science, Natural Sciences, Business Administration, Chemistry, Biology, Microbiology or a related field.",
+        "Strong communication skills and enthusiasm for working with international teams.",
+        "Proficient in MS Office, particularly Excel.",
+        "Good written and spoken English skills for communicating with international colleagues.",
+        "Structured, accurate and independent approach to work."
+      ],
+      "languages": [
+        "English"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "eurofins-77261cc053f7"
+    },
+    {
+      "company": "Eurofins",
       "title": "Stage Analista Chimico LC/GC-MS - Medical Devices Lab",
       "url": "https://jobs.smartrecruiters.com/Eurofins/744000153493909",
       "location": "Milan, it",
@@ -2891,6 +2952,40 @@
       "status": "closed",
       "closed_on": "2026-10-16",
       "uid": "eurofins-9fb9c2fcc234"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Werkstudent (m/w/d) Datenmanagement & internationale Projektunterstützung",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000167920819",
+      "location": "Hamburg, de",
+      "country": "",
+      "first_seen": "2026-12-18",
+      "posted_at": "2026-12-18",
+      "closes_at": "",
+      "closes_estimated": "2027-01-27",
+      "closes_confidence": "high",
+      "start_date": "2027-01-17",
+      "start_precision": "asap",
+      "start_evidence": "zum nächstmöglichen Zeitpunkt",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [
+        "Laufendes Studium, idealerweise in Wirtschaftsinformatik, Informatik, Naturwissenschaften, Betriebswirtschaftslehre, Chemie, Biologie, Mikrobiologie oder einem vergleichbaren Studiengang.",
+        "Kommunikationsfreude und Freude an der Zusammenarbeit mit internationalen Teams",
+        "Sicherer Umgang mit MS Office, insbesondere Excel",
+        "Gute Englischkenntnisse in Wort und Schrift für die Kommunikation mit internationalen Kollegen",
+        "Strukturierte, sorgfältige und selbstständige Arbeitsweise",
+        "Interesse an IT-Systemen, Datenmanagement und Laborprozessen",
+        "Erste Erfahrungen mit Datenbanken oder Datenmanagement sind von Vorteil, aber keine Voraussetzung",
+        "Das erwartet dich"
+      ],
+      "languages": [],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "eurofins-a47e7a872f13"
     },
     {
       "company": "Eurofins",
@@ -3519,6 +3614,35 @@
       "status": "open",
       "closed_on": "",
       "uid": "eurofins-f6d848ef9107"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Stage - Ingénieur Informatique / Business Analyst (H/F) - Nantes (44)",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000167904479",
+      "location": "Nantes, fr",
+      "country": "",
+      "first_seen": "2026-12-18",
+      "posted_at": "2026-12-18",
+      "closes_at": "",
+      "closes_estimated": "2027-01-27",
+      "closes_confidence": "high",
+      "start_date": "2027-01-17",
+      "start_precision": "asap",
+      "start_evidence": "Démarrage : dès que possible",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "4-8 months",
+      "requirements": [
+        "Le travail doit s’insérer dans une démarche de garantie qualité vis-à-vis du laboratoire pour nos clients : maitrise du développement informatique, support à la traçabilité, garantie de la qualité des résultats d’analyses."
+      ],
+      "languages": [
+        "French"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "eurofins-fee20be955cb"
     },
     {
       "company": "Eurofins",
