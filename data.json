@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "vocab": {
     "stages": [
       "Not applied",
@@ -52,8 +52,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-21",
       "uid": "almirall-3028d459be92"
     },
     {
@@ -77,8 +77,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-21",
       "uid": "almirall-5e933501d3db"
     },
     {
@@ -138,8 +138,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-21",
       "uid": "almirall-ac6fda42bd3f"
     },
     {
@@ -1460,7 +1460,7 @@
       "first_seen": "2026-11-23",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-24",
+      "closes_estimated": "2027-01-25",
       "closes_confidence": "low",
       "start_date": "2027-09-01",
       "start_precision": "month",
@@ -1654,7 +1654,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "2026-04-23",
       "closes_at": "",
-      "closes_estimated": "2026-12-27",
+      "closes_estimated": "2026-12-28",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -2502,8 +2502,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-21",
       "uid": "eurofins-6728d3caa143"
     },
     {
@@ -2875,8 +2875,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-21",
       "uid": "eurofins-9d84e58919b7"
     },
     {
@@ -5519,9 +5519,9 @@
       "first_seen": "2026-12-08",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-19",
+      "closes_estimated": "2027-01-20",
       "closes_confidence": "low",
-      "start_date": "2027-01-19",
+      "start_date": "2027-01-20",
       "start_precision": "asap",
       "start_evidence": "Starting date: As soon as possible",
       "season": "PhD / Thesis",
@@ -5591,7 +5591,7 @@
       "first_seen": "2026-09-28",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-19",
+      "closes_estimated": "2027-01-20",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -5728,7 +5728,7 @@
       "first_seen": "2026-09-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-01-19",
+      "closes_estimated": "2027-01-20",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6458,7 +6458,7 @@
       "first_seen": "2026-10-01",
       "posted_at": "2026-10-01",
       "closes_at": "",
-      "closes_estimated": "2026-12-27",
+      "closes_estimated": "2026-12-28",
       "closes_confidence": "low",
       "start_date": "2027-01-01",
       "start_precision": "month",
@@ -6612,8 +6612,8 @@
       ],
       "process": "1 round: HR screen → Manager interview",
       "process_rounds": 1,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-21",
       "uid": "nemera-48dbb0e958f2"
     },
     {
@@ -6753,7 +6753,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-11-02",
       "closes_at": "",
-      "closes_estimated": "2026-12-27",
+      "closes_estimated": "2026-12-28",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6842,7 +6842,7 @@
       "first_seen": "2026-11-05",
       "posted_at": "2026-11-04",
       "closes_at": "",
-      "closes_estimated": "2026-12-27",
+      "closes_estimated": "2026-12-28",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
