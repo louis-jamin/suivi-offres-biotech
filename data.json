@@ -6576,8 +6576,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-21",
       "uid": "lesaffre-da84d5525360"
     },
     {
@@ -6957,6 +6957,31 @@
       "status": "closed",
       "closed_on": "2026-11-29",
       "uid": "regeneron-ea54eb391abf"
+    },
+    {
+      "company": "Revvity",
+      "title": "UX & Product Design Intern (AI-Enabled Design Practice)",
+      "url": "https://revvity.wd103.myworkdayjobs.com/External/job/United-Kingdom---Remote/UX---Product-Design-Intern--AI-Enabled-Design-Practice-_JR-046208",
+      "location": "United Kingdom - Remote",
+      "country": "",
+      "first_seen": "2026-12-21",
+      "posted_at": "",
+      "closes_at": "",
+      "closes_estimated": "2027-02-04",
+      "closes_confidence": "low",
+      "start_date": "",
+      "start_precision": "",
+      "start_evidence": "",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [],
+      "languages": [],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "revvity-21609e84206e"
     },
     {
       "company": "Revvity",
