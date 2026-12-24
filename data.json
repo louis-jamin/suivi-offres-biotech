@@ -2117,9 +2117,38 @@
       ],
       "process": "",
       "process_rounds": null,
+      "status": "closed",
+      "closed_on": "2026-12-24",
+      "uid": "eurofins-13a22e29f1aa"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Stage - Ingénieur Informatique / Business Analyst (H/F) - Nantes (44)",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000168896309",
+      "location": "Nantes, fr",
+      "country": "",
+      "first_seen": "2026-12-24",
+      "posted_at": "2026-12-24",
+      "closes_at": "",
+      "closes_estimated": "2027-02-02",
+      "closes_confidence": "high",
+      "start_date": "2027-01-23",
+      "start_precision": "asap",
+      "start_evidence": "Démarrage : dès que possible",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "4-8 months",
+      "requirements": [
+        "Le travail doit s’insérer dans une démarche de garantie qualité vis-à-vis du laboratoire pour nos clients : maitrise du développement informatique, support à la traçabilité, garantie de la qualité des résultats d’analyses."
+      ],
+      "languages": [
+        "French"
+      ],
+      "process": "",
+      "process_rounds": null,
       "status": "open",
       "closed_on": "",
-      "uid": "eurofins-13a22e29f1aa"
+      "uid": "eurofins-1b5aee73cc50"
     },
     {
       "company": "Eurofins",
@@ -2375,6 +2404,34 @@
       "status": "closed",
       "closed_on": "2026-12-10",
       "uid": "eurofins-4b6f11a7fc0a"
+    },
+    {
+      "company": "Eurofins",
+      "title": "Stage - Chef de projets Qualité (H/F) - Nantes (44)",
+      "url": "https://jobs.smartrecruiters.com/Eurofins/744000168895825",
+      "location": "Nantes, fr",
+      "country": "",
+      "first_seen": "2026-12-24",
+      "posted_at": "2026-12-24",
+      "closes_at": "",
+      "closes_estimated": "2027-02-02",
+      "closes_confidence": "high",
+      "start_date": "2027-02-01",
+      "start_precision": "month",
+      "start_evidence": "Démarrage : février/mars 2027",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "6 months",
+      "requirements": [],
+      "languages": [
+        "English",
+        "French"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "eurofins-556203941e93"
     },
     {
       "company": "Eurofins",
@@ -3896,8 +3953,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-24",
       "uid": "eurofins-fee20be955cb"
     },
     {
@@ -6342,8 +6399,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-24",
       "uid": "ipsen-6193a5fe8b50"
     },
     {
@@ -6392,8 +6449,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-24",
       "uid": "ipsen-85462b699ea0"
     },
     {
@@ -6653,8 +6710,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-24",
       "uid": "ipsen-daaaa2ab1da0"
     },
     {
