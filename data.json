@@ -52,8 +52,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-25",
       "uid": "almirall-3028d459be92"
     },
     {
@@ -77,8 +77,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-25",
       "uid": "almirall-5e933501d3db"
     },
     {
@@ -149,8 +149,8 @@
       ],
       "process": "Final / on-site",
       "process_rounds": 1,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-25",
       "uid": "almirall-ac6fda42bd3f"
     },
     {
@@ -235,8 +235,8 @@
       ],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-25",
       "uid": "almirall-c5d609257bae"
     },
     {
@@ -10751,8 +10751,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "open",
-      "closed_on": "",
+      "status": "closed",
+      "closed_on": "2026-12-25",
       "uid": "sanofi-7f414d35f3ed"
     },
     {
