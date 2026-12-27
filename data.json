@@ -6434,7 +6434,7 @@
       "first_seen": "2026-12-24",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-02-07",
+      "closes_estimated": "2027-02-10",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6446,8 +6446,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-24",
+      "status": "open",
+      "closed_on": "",
       "uid": "ipsen-6193a5fe8b50"
     },
     {
@@ -6484,7 +6484,7 @@
       "first_seen": "2026-12-24",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-02-07",
+      "closes_estimated": "2027-02-10",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6496,8 +6496,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-24",
+      "status": "open",
+      "closed_on": "",
       "uid": "ipsen-85462b699ea0"
     },
     {
@@ -6745,7 +6745,7 @@
       "first_seen": "2026-12-24",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-02-07",
+      "closes_estimated": "2027-02-10",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -6757,8 +6757,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-24",
+      "status": "open",
+      "closed_on": "",
       "uid": "ipsen-daaaa2ab1da0"
     },
     {
@@ -7023,6 +7023,36 @@
       "status": "closed",
       "closed_on": "2026-12-21",
       "uid": "lesaffre-da84d5525360"
+    },
+    {
+      "company": "Lonza",
+      "title": "EHS Internship - 80-100%",
+      "url": "https://lonza.wd3.myworkdayjobs.com/Lonza_Careers/job/CH---Basel/EHS-Internship---80-100-_R81604",
+      "location": "CH - Basel",
+      "country": "Switzerland",
+      "first_seen": "2026-12-27",
+      "posted_at": "2026-12-07",
+      "closes_at": "",
+      "closes_estimated": "2027-01-21",
+      "closes_confidence": "high",
+      "start_date": "",
+      "start_precision": "",
+      "start_evidence": "",
+      "season": "Off-cycle",
+      "contract": "Internship",
+      "duration": "",
+      "requirements": [
+        "Currently pursuing or recently completed a Bachelor’s or Master’s degree in Public Health, Health Sciences, Psychology, Health Promotion, Human Factors, Communications, Applied Sport Science or a related field."
+      ],
+      "languages": [
+        "English",
+        "German"
+      ],
+      "process": "",
+      "process_rounds": null,
+      "status": "open",
+      "closed_on": "",
+      "uid": "lonza-bc251314339e"
     },
     {
       "company": "Nemera",
