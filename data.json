@@ -40,7 +40,7 @@
       "first_seen": "2026-12-18",
       "posted_at": "",
       "closes_at": "",
-      "closes_estimated": "2027-02-08",
+      "closes_estimated": "2027-02-14",
       "closes_confidence": "low",
       "start_date": "",
       "start_precision": "",
@@ -52,8 +52,8 @@
       "languages": [],
       "process": "",
       "process_rounds": null,
-      "status": "closed",
-      "closed_on": "2026-12-25",
+      "status": "open",
+      "closed_on": "",
       "uid": "almirall-3028d459be92"
     },
     {
